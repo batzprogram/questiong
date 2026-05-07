@@ -24,7 +24,7 @@ startBtn.addEventListener("click", () => {
 
 yesBtn.addEventListener("click", () => {
     window.location.href =
-        "https://wa.me/6281234567890?text=I%20LOVE%20YOU%20TOO";
+        "https://wa.me/6283833394640?text=y";
 });
 
 noBtn.addEventListener("click", () => {
@@ -61,6 +61,6 @@ noBtn.addEventListener("click", () => {
     } else {
 
         window.location.href =
-            "https://wa.me/6281234567890?text=okay%20fine%20you%20win%20😔";
+            "https://wa.me/6283833394640?text=yea im done. cause... [isi sendiri]";
     }
 });
